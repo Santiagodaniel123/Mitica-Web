@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="MITICA Gastronomía de Autor en Villa Belgrano, Córdoba. Cocina de autor, sushi, vinos y coctelería." />
+    <meta name="theme-color" content="#0B0B0B" />
+    <meta property="og:title" content="MITICA — Gastronomía de Autor" />
+    <meta property="og:description" content="Cocina de autor, sushi, vinos y coctelería en Villa Belgrano, Córdoba." />
+    <meta property="og:type" content="website" />
+    <title>MITICA | Gastronomía de Autor · Córdoba</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Great+Vibes&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header" id="inicio">
+      <nav class="nav container" aria-label="Navegación principal">
+        <a class="brand" href="#inicio" aria-label="MITICA, inicio"><span class="brand-mark">M</span><span>MITICA</span></a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span><span class="sr-only">Abrir menú</span></button>
+        <div class="nav-links" id="nav-links">
+          <a href="#mitica">Mitica</a><a href="#happy-hour">Happy Hour</a><a href="#cartas">Cartas</a><a href="#reservas">Reservas</a><a href="#ubicacion">Ubicación</a>
+          <a class="nav-reserve" href="https://www.covermanager.com/reservation/module_restaurant/restaurante-mitica/spanish" target="_blank" rel="noopener">Reservar</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-wave wave-one"></div><div class="hero-wave wave-two"></div>
+        <div class="hero-content container">
+          <p class="eyebrow">Villa Belgrano · Córdoba</p>
+          <div class="hero-monogram" aria-hidden="true">M</div>
+          <h1 id="hero-title">MITICA</h1>
+          <p class="hero-subtitle">Gastronomía de Autor <span aria-hidden="true">🍽️</span></p>
+          <p class="chef-quote">“Una experiencia para recordar, creada alrededor de cada detalle.”</p>
+          <div class="hero-actions"><a class="button button-primary" href="https://www.covermanager.com/reservation/module_restaurant/restaurante-mitica/spanish" target="_blank" rel="noopener">Reservar mesa</a><a class="button button-ghost" href="#cartas">Ver carta <span aria-hidden="true">↓</span></a></div>
+        </div>
+        <a class="scroll-cue" href="#mitica">Descubrí Mitica <span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section class="intro section container" id="mitica" aria-labelledby="intro-title">
+        <div class="intro-copy reveal"><p class="script">Nuestra esencia</p><h2 id="intro-title">Sabores que cuentan una historia.</h2><p>Mitica es un punto de encuentro para la cocina de autor, el sushi, los vinos y la coctelería en Villa Belgrano, Córdoba. Una mesa pensada para disfrutar sin prisa.</p><p class="chef">Executive Chef <a href="https://www.instagram.com/franpicca3/" target="_blank" rel="noopener">@franpicca3</a></p></div>
+        <figure class="intro-image reveal"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Mesa de restaurante preparada para una cena" loading="lazy" /><figcaption>Gastronomía de Autor</figcaption></figure>
+      </section>
+
+      <section class="happy section" id="happy-hour" aria-labelledby="happy-title"><div class="container happy-inner reveal"><div><p class="eyebrow">De lunes a sábado</p><h2 id="happy-title">Happy <em>Hour</em></h2></div><div class="happy-offers"><p><strong>18:00 a 20:00</strong><span>Cocktails seleccionados <b>50% OFF</b></span><span>Entradas seleccionadas <b>20% OFF</b></span></p><p class="late"><strong>Late Happy Hour</strong><span>Lunes a jueves de 23:00 al cierre</span></p></div></div></section>
+
+      <section class="menu-section section" id="cartas" aria-labelledby="menu-title"><div class="container"><div class="section-heading reveal"><p class="script">Elegí tu experiencia</p><h2 id="menu-title">Nuestras cartas</h2><p>Todos los sabores de Mitica, en un solo lugar.</p></div><div class="menu-controls reveal"><div class="tabs" role="tablist" aria-label="Cartas de Mitica"><button role="tab" aria-selected="true" aria-controls="menu-content" id="tab-desayunos" data-tab="desayunos">Desayunos<br>y Meriendas</button><button role="tab" aria-selected="false" aria-controls="menu-content" id="tab-resto" data-tab="resto">Menú Resto</button><button role="tab" aria-selected="false" aria-controls="menu-content" id="tab-sushi" data-tab="sushi">Sushi</button><button role="tab" aria-selected="false" aria-controls="menu-content" id="tab-vinos" data-tab="vinos">Vinos</button><button role="tab" aria-selected="false" aria-controls="menu-content" id="tab-tragos" data-tab="tragos">Tragos</button><button role="tab" aria-selected="false" aria-controls="menu-content" id="tab-cafeteria" data-tab="cafeteria">Cafetería</button></div><label class="search"><span class="sr-only">Buscar en la carta</span><input id="menu-search" type="search" placeholder="Buscar plato o bebida..." autocomplete="off" /><span aria-hidden="true">⌕</span></label></div><div id="menu-content" class="menu-content" role="tabpanel" aria-live="polite" aria-labelledby="tab-desayunos"></div></div></section>
+
+      <section class="reservations section" id="reservas" aria-labelledby="reservas-title"><div class="container reservation-card reveal"><p class="script">Tu mesa te espera</p><h2 id="reservas-title">Reservas</h2><p>Reservá tu experiencia en Mitica o escribinos para realizar una consulta.</p><div class="reservation-actions"><a class="button button-primary" href="https://www.covermanager.com/reservation/module_restaurant/restaurante-mitica/spanish" target="_blank" rel="noopener">Reservar con CoverManager</a><a class="text-link" href="https://api.whatsapp.com/send/?phone=543512914030&amp;text=Hola%21%20Quisiera%20hacer%20una%20reserva%20para%20....." target="_blank" rel="noopener">Consultar por WhatsApp ↗</a></div></div></section>
+
+      <section class="location section container" id="ubicacion" aria-labelledby="location-title"><div class="location-copy reveal"><p class="script">Encontranos</p><h2 id="location-title">Villa Belgrano,<br>Córdoba.</h2><address>Av. Carlos F. Gauss 5447<br>B° Villa Belgrano, Córdoba Capital<br>Argentina · CP 5014</address><a class="text-link" href="https://www.google.com/maps/place/Mitica/@-31.3595155,-64.25245,17z/data=!3m1!4b1!4m6!3m5!1s0x94329fec3beb4d3b:0x8b62241844d80fd0!8m2!3d-31.3595155!4d-64.25245!16s%2Fg%2F11v40w8403?entry=ttu&amp;g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Cómo llegar ↗</a><div class="hours"><h3>Horarios</h3><p>Lunes a jueves: 8:00 a 00:30.</p><p>Viernes y sábado: 8:00 a 01:00.</p><p>Domingo: cerrado.</p></div></div><div class="map-wrap reveal"><iframe title="Mapa de ubicación de Mitica" src="https://www.google.com/maps?q=-31.3595155,-64.25245&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></section>
+
+      <section class="reviews"><div class="container review-inner reveal"><div><p class="script">Tu opinión nos inspira</p><h2>¿Disfrutaste Mitica?</h2></div><div class="review-links"><a href="https://www.google.com/maps/place/Mitica/@-31.3595155,-64.25245,17z/data=!3m1!4b1!4m6!3m5!1s0x94329fec3beb4d3b:0x8b62241844d80fd0!8m2!3d-31.3595155!4d-64.25245!16s%2Fg%2F11v40w8403?entry=ttu&amp;g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Google <span>Dejanos tu reseña ↗</span></a><a href="https://www.tripadvisor.com.ar/UserReviewEdit-g312768-d27161358-Mitica-Cordoba_Province_of_Cordoba_Central_Argentina.html" target="_blank" rel="noopener">TripAdvisor <span>Dejanos tu reseña ↗</span></a></div></div></section>
+    </main>
+
+    <footer class="footer"><div class="container footer-grid"><div><a class="brand" href="#inicio"><span class="brand-mark">M</span><span>MITICA</span></a><p>Gastronomía de Autor</p></div><div><h2>Contacto</h2><p>Av. Carlos F. Gauss 5447<br>Villa Belgrano, Córdoba</p><a href="tel:+543512914030">+54 351 291-4030</a></div><div><h2>Seguinos</h2><a href="https://www.instagram.com/mitica.gauss/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://open.spotify.com/user/31rqubvoce7u2bcidwftwjc2aif4?si=f19e1a01c9bd46ed&amp;nd=1&amp;dlsi=b0a3b82e991143e3" target="_blank" rel="noopener">Spotify ↗</a></div><div><h2>Horarios</h2><p>Lun a Jue · 8:00 a 00:30<br>Vie y Sáb · 8:00 a 01:00<br>Domingo · cerrado</p></div></div><div class="container footer-bottom"><p>Gracias por tu visita. Te esperamos nuevamente.</p><p>*Servicio de mesa $800</p></div></footer>
+    <a class="whatsapp" href="https://api.whatsapp.com/send/?phone=543512914030&amp;text=Hola%21%20Quisiera%20hacer%20una%20reserva%20para%20....." target="_blank" rel="noopener" aria-label="Contactar a Mitica por WhatsApp">◔</a><button class="back-to-top" aria-label="Volver arriba">↑</button>
+    <script src="js/menu-data.js"></script><script src="js/app.js"></script>
+  </body>
+</html>
